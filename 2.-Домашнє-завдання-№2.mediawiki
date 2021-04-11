@@ -3,7 +3,7 @@
 
 === ===
 
-=== ===
+===Можливості модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
 [[https://github.com/DariaMinieieva/sustainable_energy_project/raw/main/images/img_1.png]]
 [[https://github.com/DariaMinieieva/sustainable_energy_project/raw/main/images/img_2.png]]
 [[https://github.com/DariaMinieieva/sustainable_energy_project/raw/main/images/img_3.png]]
