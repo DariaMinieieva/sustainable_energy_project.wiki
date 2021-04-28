@@ -23,7 +23,8 @@ _uv -  рівень ультрафіолетового випромінюван�
 
 Методи, які використовуються при роботі класу:
 
- __init__(self, sunset=None, sunrise=None, clouds=None, snow=None, temperature=None, uv=None)- метод, який призначений для встановлення атрибутів на позначення певних видів інформації. 
+ __init__(self, sunset=None, sunrise=None, clouds=None, snow=None, temperature=None, uv=None)- метод, 
+який призначений для встановлення атрибутів на позначення певних видів інформації. 
 
 set_sunset(self, value) - метод, у якому атрибуту _sunset присвоюється певне значення.
 
