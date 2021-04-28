@@ -91,5 +91,6 @@ direction_to_rotate(self) - рахує бажаний напрямок турб�
 ==ADT diagrams==
 [[https://github.com/DariaMinieieva/sustainable_energy_project/blob/main/images/diagrams.png]]
 
-
+==Data structure diagram==
+[[https://github.com/DariaMinieieva/sustainable_energy_project/blob/Sydor/images/llistdiagram.png]]
 
