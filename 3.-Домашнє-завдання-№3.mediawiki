@@ -88,7 +88,8 @@ wind_efficiency(self) - рахує ефективність вітру на ос
 
 direction_to_rotate(self) - рахує бажаний напрямок турбіни на основі напрямку вітру, присвоює отримане значення атрибуту _turbine_direction та повертає цей атрибут. 
 
-
+ADT diagrams:
+[[https://github.com/DariaMinieieva/sustainable_energy_project/blob/main/images/diagrams.png]]
 
 
 
