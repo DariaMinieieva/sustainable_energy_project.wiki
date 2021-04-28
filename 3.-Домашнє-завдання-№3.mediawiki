@@ -75,7 +75,7 @@ _turbine_direction - атрибут, що описує бажаний напря
 Методи: 
 
 __init__(self, wnd_speed=None, wnd_degree-None)- метод, який призначений для встановлення атрибутів на позначення певних видів інформації. Включає 4 атрибути: _wnd_speed, _wnd_degree, _wind_efficiency_level та _turbine_direction.
- 
+
 set_wnd_speed(self, value) - встановлює значення атрибута  _wnd_speed як value.
 
 set_wnd_degree(self, value) - встановлює значення атрибута  _wnd_degree як value.
